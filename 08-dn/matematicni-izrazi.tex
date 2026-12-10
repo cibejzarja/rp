@@ -131,23 +131,28 @@ $ \begin{pmatrix}
 Izračunaj naslednjo determinanto \(2n \times 2n\), ki ima na neoznačenih mestih ničle.
 % Prazna mesta v determinanti dobite tako, da med znakoma & ne napišete ničesar.
 % Pike naredijo ukazi cdots (vodoravne), vdots (navpične) in ddots (poševne).
-??
-% 1  1
-% 2  2
-%
-% n-1  n-1
-% 1  2  n-1  n  n+1  n+2  2n
-% n+1  n+1
-% n+2  n+2
-%
-% 2n  2n
-
+$ \begin{vmatrix}
+1 & & & &1 & & & & \\
+  &2 & & &2 & & & & \\
+  & &\ddots & &\vdots & & & & \\
+  & & &n-1  &n-1 & & & & \\
+1 &2 &\cdots &n-1  &n  &n+1  &n+2 &\cdots &2n \\
+  & & & &n+1 &n+1 & & & \\
+  & & & &n+2 & &n+2 & & \\
+  & & & &\vdots & & &\ddots & \\
+  & & & &2n & & & &2n
+\end{vmatrix}
+$
 \section*{Grupe}
 
 Naj bo
 % Definiciji množic G in H sta v rešitvi poravnani pri enačaju, z okoljem align*.
 % Zavita oklepaja napišete kot \{ in \}, presledek za podpičjem pa z ukazom \;
-??
+\begin{align}
+    G &= \{z \in \mathbb{C}; z = 2^k (\cos{(m \pi 2)} + i \sin{(m \pi 2)}), k, m \in \mathbb{Z}\}
+    H &= \{(x, y) \in \mathbb{R}^2 ; x, y \in \mathbb{Z}\}
+\end{align}
+
 \begin{enumerate}
 \item
 Pokaži, da je \(G\) podgrupa v grupi $\mathbb{C} \text{\} \{0\}, \cdot$
